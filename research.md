@@ -34,20 +34,7 @@ moderating efect of local leaders’ personal characteristics and fnd that the a
 </p>
 </details>
 
-["公共安全基础设施建设与居民服务消费"](https://www.dropbox.com/scl/fi/dmm2rio56yrb4zq2vdhvj/_-1.pdf?rlkey=dnk6hjjdsj5pp52bqepkry0nv&st=vfw7h887&dl=0), with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan) and Yichuan Zhang.      
-*世界经济*, 2025.
-<details>
-<summary><u>Abstract</u></summary> 
-<p> The integration of digital technologies into public safety governance has become an important pathway for modernizing the national security system and governance capacity, as well as for maintaining national security and social stability. This paper employs a semi-supervised deep learning algorithm to collect and compile procurement announcements for video surveillance systems issued by prefecture-level city governments in China. These data are matched with four waves of the China Family Panel Studies (CFPS) from 2014 to 2020 to examine the impact of digital public safety infrastructure on household service consumption.The results show that a higher density of public video surveillance equipment is associated with greater household expenditure on services. This finding is further supported by an instrumental variable approach that exploits the historical distribution of core technologies underlying video surveillance systems. The underlying mechanism operates through improved public security: the deployment of video surveillance reduces both economic and violent crimes and strengthens property rights protection. These improvements, in turn, increase the number of service-sector establishments on the supply side, enhance residents’ perceived sense of safety on the demand side, and stimulate nighttime economic activities. This study provides theoretical support for the deployment of public video surveillance systems and offers policy implications for crime prevention, property rights protection, and the improvement of household consumption decisions.
-</p>
-</details>
 
-["财政压力与罚没收入",](https://www.dropbox.com/scl/fi/jiex4tfgpvmj6y4asmjmj/_.pdf?rlkey=0d60c2vmdiajbvjf1pjbeie5y&st=90n6v5lt&dl=0) with with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan) and Chenglin Li.   
-*经济理论与经济管理*, 2025. 
-人大复印报刊资料《财政与税务》2025年第8期全文转载。
-
-["地方政府建设智能视频监控系统的影响因素研究",](https://www.dropbox.com/scl/fi/r8dve05n8kk3l3pagj1ys/_.pdf?rlkey=fwd3q59wm9keogij129j95spf&st=1xuk0km7&dl=0) with with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan) and Yulan Zhao.   
-*复旦公共行政评论*, 2025.  
 <br><br>
 ### The Government Behavior under Big Data Applications 
 <br><br>
@@ -59,22 +46,7 @@ moderating efect of local leaders’ personal characteristics and fnd that the a
 concentrate on goods and construction projects procurement, high-value contracts, and favor local suppliers. It is likely that UILI rules intensify budgetary uncertainty embedded in hierarchical allocation of fiscal fund.
 </p>
 </details>
-
-"社会与政府协同推动政府采购质量提升——基于政府采购协会成立的视角", with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan).
-*经济学（季刊）*, Accepted
-<details>
-<summary><u>Abstract</u></summary> 
-<p> Effective government–society interactions can improve the quality of public spending. Using more than 13 million government procurement announcements from the China Government Procurement Network, this paper examines the impact of the establishment of government procurement associations on procurement quality. We find that the formation of such associations significantly improves the quality of government procurement. This effect is more pronounced in regions with weaker social capital and lower fiscal transparency. The mechanism analysis shows that procurement associations enhance procurement quality by establishing industry standards that reduce irregularities and by facilitating communication and information coordination between buyers and suppliers. In addition, procurement associations significantly increase market competition and promote cross-regional procurement. These effects contribute to the integration of procurement markets and support the development of a unified national market.
-</p>
-</details>
-
-
-["中国政府采购公告数据的使用和潜在问题",](https://www.dropbox.com/scl/fi/9cskd6h0j9d432v2wh44b/_.pdf?rlkey=164kwgkfzy7i64l5dizp68sd6&st=b0b0fejg&dl=0) with with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan).   
-*产业经济评论*, 2023.  
-
-
-["我国政府采购支出质量的评价及影响因素研究———基于政府采购信息披露质量的视角",](https://www.dropbox.com/scl/fi/y3l2ysna0nb82wwpxcplj/_.pdf?rlkey=9fuyszwob4h6e7bclrhml3c5i&st=4casb9b2&dl=0) with with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan).   
-*宏观质量研究*, 2025.  
+ 
 
 <br><br>
 ### Behavioral and Experimental Economics  
@@ -118,9 +90,42 @@ concentrate on goods and construction projects procurement, high-value contracts
 </details>
 
 
+<br><br>
+### Chinese Journal  
+<br><br>
+"社会与政府协同推动政府采购质量提升——基于政府采购协会成立的视角", with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan).
+*经济学（季刊）*, 2026.
+<details>
+<summary><u>Abstract</u></summary> 
+<p> Effective government–society interactions can improve the quality of public spending. Using more than 13 million government procurement announcements from the China Government Procurement Network, this paper examines the impact of the establishment of government procurement associations on procurement quality. We find that the formation of such associations significantly improves the quality of government procurement. This effect is more pronounced in regions with weaker social capital and lower fiscal transparency. The mechanism analysis shows that procurement associations enhance procurement quality by establishing industry standards that reduce irregularities and by facilitating communication and information coordination between buyers and suppliers. In addition, procurement associations significantly increase market competition and promote cross-regional procurement. These effects contribute to the integration of procurement markets and support the development of a unified national market.
+</p>
+</details>
+
+
+["中国政府采购公告数据的使用和潜在问题",](https://www.dropbox.com/scl/fi/9cskd6h0j9d432v2wh44b/_.pdf?rlkey=164kwgkfzy7i64l5dizp68sd6&st=b0b0fejg&dl=0) with with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan).   
+*产业经济评论*, 2023.  
+
+["公共安全基础设施建设与居民服务消费"](https://www.dropbox.com/scl/fi/dmm2rio56yrb4zq2vdhvj/_-1.pdf?rlkey=dnk6hjjdsj5pp52bqepkry0nv&st=vfw7h887&dl=0), with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan) and Yichuan Zhang.      
+*世界经济*, 2025.
+<details>
+<summary><u>Abstract</u></summary> 
+<p> The integration of digital technologies into public safety governance has become an important pathway for modernizing the national security system and governance capacity, as well as for maintaining national security and social stability. This paper employs a semi-supervised deep learning algorithm to collect and compile procurement announcements for video surveillance systems issued by prefecture-level city governments in China. These data are matched with four waves of the China Family Panel Studies (CFPS) from 2014 to 2020 to examine the impact of digital public safety infrastructure on household service consumption.The results show that a higher density of public video surveillance equipment is associated with greater household expenditure on services. This finding is further supported by an instrumental variable approach that exploits the historical distribution of core technologies underlying video surveillance systems. The underlying mechanism operates through improved public security: the deployment of video surveillance reduces both economic and violent crimes and strengthens property rights protection. These improvements, in turn, increase the number of service-sector establishments on the supply side, enhance residents’ perceived sense of safety on the demand side, and stimulate nighttime economic activities. This study provides theoretical support for the deployment of public video surveillance systems and offers policy implications for crime prevention, property rights protection, and the improvement of household consumption decisions.
+</p>
+</details>
+
+["财政压力与罚没收入",](https://www.dropbox.com/scl/fi/jiex4tfgpvmj6y4asmjmj/_.pdf?rlkey=0d60c2vmdiajbvjf1pjbeie5y&st=90n6v5lt&dl=0) with with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan) and Chenglin Li.   
+*经济理论与经济管理*, 2025. 
+人大复印报刊资料《财政与税务》2025年第8期全文转载。
+
+["地方政府建设智能视频监控系统的影响因素研究",](https://www.dropbox.com/scl/fi/r8dve05n8kk3l3pagj1ys/_.pdf?rlkey=fwd3q59wm9keogij129j95spf&st=1xuk0km7&dl=0) with with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan) and Yulan Zhao.   
+*复旦公共行政评论*, 2025.  
+
+["我国政府采购支出质量的评价及影响因素研究———基于政府采购信息披露质量的视角",](https://www.dropbox.com/scl/fi/y3l2ysna0nb82wwpxcplj/_.pdf?rlkey=9fuyszwob4h6e7bclrhml3c5i&st=4casb9b2&dl=0) with with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan).   
+*宏观质量研究*, 2025. 
+
 
 ---
-## Working Papers
+## Working Papers Selected
 
 "Why Are There So Many Surveillance Cameras in China: Revenue Motivation Behind Law Enforcement", with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan) and Chenglin Li.   
 <details>
@@ -154,7 +159,7 @@ revenues, more driver petitions, and reduced activity in related industries, wit
 
 ---
 
-## In Progress Projects
+## In Progress Projects Selected
 
      
 <!--"Buying in Small Quantities", with Yuzhi Yao. 
