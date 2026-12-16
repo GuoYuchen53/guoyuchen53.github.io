@@ -14,12 +14,12 @@ layout: default
 
 ## About
 
-Hi, this is Yuchen Guo. I am a Postdoctoral Fellow, Collaborating Mentor: [**Ruixue Jia (UCSD)**](https://www.ruixuejia.com/), [**Ying Bai (CUHK)**](https://yingbai.org/)
+Hi, this is Yuchen Guo. I am a Postdoctoral Fellow, Collaborating Mentor: [**Ruixue Jia (UCSD)**](https://www.ruixuejia.com/), [**Ying Bai (HKU)**](https://www.hkubs.hku.hk/people/ying-bai/)
 CUHK-UC San Diego Joint Laboratory on Chinese Economy; Department of Economics, Chinese University of Hong Kong. 
 
 My research interests are in **Digital Economics**, **Historical Economics** and **Political Economy**. My work focuses on the use of **big data in economic research**, with a particular emphasis on large-scale text and image data.
 
-**Education**  
+<!--**Education**  
 Nov.2023-Nov.2024
 Visiting PhD program at the Department of Economics, University of California, San Diego  
 ***Co-Advisor: Ruixue Jia***   **（Funding from China Scholarship Council）**  
@@ -27,6 +27,8 @@ Visiting PhD program at the Department of Economics, University of California, S
 Sept.2021-June.2025 
 PhD  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 School of Government, Sun Yat-sen University&nbsp; CHINA
+-->
+
 
 <!--**References:** [Arthur Lewbel](https://sites.google.com/bc.edu/arthur-lewbel) (chair), [Charles Murry](https://charliemurry.github.io), [Richard Sweeney](http://www.richard-sweeney.com)-->
 
