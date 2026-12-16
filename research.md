@@ -36,7 +36,7 @@ moderating efect of local leaders’ personal characteristics and fnd that the a
 
 
 <br><br>
-### The Government Behavior under Big Data Applications 
+### The Government Behavior 
 <br><br>
 ["Budget rollover and year-end spending in China: evidence from public procurement contracts",](https://www.dropbox.com/scl/fi/h8k3piceioi4oj0wvwjf5/CER.pdf?rlkey=7ttnknd9bvzok0hc9bozsm046&st=mxfkpov0&dl=0) with [Pinghan Liang](https://sog.sysu.edu.cn/teacher/LiangPinghan).
 *China Economic Review*, 2025
